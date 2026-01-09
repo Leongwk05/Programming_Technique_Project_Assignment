@@ -8,7 +8,7 @@
 
 using namespace std;
 
-const int NUM = 3;  // Maximum number of books
+const int NUM = 20;  // Maximum number of books
 
 struct LibraryBook  // Structure Declaration
 {
